@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coming Soon</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+    <script> window.FontAwesomeConfig = { autoReplaceSvg: 'nest'};</script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/js/all.min.js" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <style>
+        ::-webkit-scrollbar { display: none; }
+    </style>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'playfair': ['"Playfair Display"', 'serif'],
+                        'roboto': ['"Roboto"', 'sans-serif'],
+                    },
+                    colors: {
+                        'brand-black': '#121212',
+                        'brand-gold': '#eaca65',
+                        'brand-gold-light': '#EACD65',
+                        'brand-turquoise': '#eaca65',
+                        'brand-gray': '#A0A0A0',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-brand-black text-white font-roboto">
+
+    <main id="main-content" class="w-full">
+        <!-- Hero Section -->
+        <section id="hero-section" class="relative h-[800px] flex items-center justify-center text-center overflow-hidden">
+            <div class="absolute inset-0 z-0">
+                <img class="w-full h-full object-cover opacity-90" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/d89d9f80e1-e6638964ed915d321d38.png" alt="A macro shot of glistening fresh dark berries, like blackberries and currants, with subtle water droplets, in a dark, moody, and elegant still life style." />
+                <div class="absolute inset-0 bg-gradient-to-t from-brand-black via-brand-black/80 to-transparent"></div>
+            </div>
+            <div class="relative z-10 flex flex-col items-center px-4">
+                <p id="coming-soon-banner" class="text-brand-turquoise font-roboto tracking-widest text-1xl md:text-7xl uppercase mb-6">Coming Soon Maison Fresh to St Lawrence Market, Upper Level.</p>
+                <div id="logo-container" class="mb-6">
+                    <img class="h-40 w-auto" src="https://leanlivingjourney.com/wp-content/uploads/2025/10/Untitled-design-2-1.png" alt="An elegant, ornate gold filigree crest logo with the text" />
+                </div>
+                <!-- <p id="coming-soon-banner" class="text-brand-turquoise font-roboto tracking-widest text-sm uppercase mb-3">Coming Soon to St Lawrence Market, Upper Level</p> -->
+                <h1 id="main-headline" class="font-playfair text-5xl md:text-7xl font-bold text-white mb-6">Experience the Freshest Produce in Toronto</h1>
+                <p id="sub-headline" class="max-w-2xl mx-auto text-brand-gray text-lg mb-10">Sign up to receive exclusive updates, opening day announcements, and special offers from Maison Fresh.</p>
+                <form id="email-signup-form" class="w-full max-w-lg flex flex-col sm:flex-row gap-4">
+                    <input type="email" placeholder="Enter your email address" class="flex-grow bg-white/10 text-white placeholder-gray-400 px-6 py-4 rounded-full border-2 border-brand-gold/50 focus:outline-none focus:ring-2 focus:ring-brand-gold focus:border-brand-gold transition-all duration-300">
+                    <button type="submit" class="bg-brand-gold hover:bg-brand-gold-light text-brand-black font-bold px-8 py-4 rounded-full transition-transform duration-300 hover:scale-105">Notify Me</button>
+                </form>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about-section" class="py-24 bg-brand-black">
+            <div class="container mx-auto px-6 lg:px-8">
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                    <div id="about-image-container" class="h-[500px] overflow-hidden rounded-lg shadow-2xl">
+                        <img class="w-full h-full object-cover" src="https://leanlivingjourney.com/wp-content/uploads/2025/11/Your-paragraph-text-2.png" alt="A warm, inviting photo of a modern French-style market interior, with elegantly displayed organic vegetables, warm lighting, and touches of gold and dark wood. Clean, elegant, and atmospheric." />
+                    </div>
+                    <div id="about-text-content">
+                        <h2 class="font-playfair text-4xl font-bold text-white mb-6">Our Story</h2>
+                        <p class="text-brand-gray text-lg mb-6 leading-relaxed">Nestled in the heart of Toronto’s historic St Lawrence Market, Maison Fresh is born from a passion for pure, flavourful food. We believe in the simple elegance of ingredients sourced with integrity. Our ethos blends old-world market charm with modern French sophistication, creating a culinary destination for those who appreciate quality.</p>
+                        <p class="text-brand-gray text-lg leading-relaxed">We are more than just a grocery store; we are a celebration of culinary craft, local partnerships, and the vibrant community that makes our city unique.</p>
+                        <div class="mt-8 pt-6 border-t border-brand-gold/20 flex space-x-8">
+                            <div class="flex items-center text-white">
+                                <i class="fa-solid fa-leaf text-brand-turquoise text-2xl mr-3"></i>
+                                <span class="font-semibold">100% Organic Produce</span>
+                            </div>
+                            <div class="flex items-center text-white">
+                                <i class="fa-solid fa-handshake-angle text-brand-turquoise text-2xl mr-3"></i>
+                                <span class="font-semibold">Local Partnerships</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Product Categories Section -->
+        <section id="categories-section" class="py-24 bg-[#1a1a1a]">
+            <div class="container mx-auto px-6 lg:px-8 text-center">
+                <h2 class="font-playfair text-4xl font-bold text-white mb-4">A Glimpse of Our Offerings</h2>
+                <p class="max-w-3xl mx-auto text-brand-gray text-lg mb-16">Discover a curated selection of the finest organic produce, artisan goods, and prepared foods, crafted with passion and precision.</p>
+                <div id="category-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                    <div id="category-card-1" class="group relative overflow-hidden rounded-lg">
+                        <div class="h-80">
+                            <img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/e5f0a2bd87-3446d6cad232182fb806.png" alt="A vibrant, colourful array of fresh organic vegetables on a rustic dark wood table. Carrots, beets, leafy greens. High-end food photography." />
+                        </div>
+                        <div class="absolute inset-0 bg-black/60 flex items-end p-6">
+                            <h3 class="font-playfair text-2xl font-bold text-white">Artisan Produce</h3>
+                        </div>
+                    </div>
+                    <div id="category-card-2" class="group relative overflow-hidden rounded-lg">
+                        <div class="h-80">
+                           <img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/046fb84a3f-2d4e88e7efefae393cec.png" alt="A beautifully composed gourmet salad in a ceramic bowl, featuring exotic greens, edible flowers, and a light vinaigrette. Top-down shot, elegant food styling." />
+                        </div>
+                        <div class="absolute inset-0 bg-black/60 flex items-end p-6">
+                            <h3 class="font-playfair text-2xl font-bold text-white">Gourmet Salads</h3>
+                        </div>
+                    </div>
+                    <div id="category-card-3" class="group relative overflow-hidden rounded-lg">
+                        <div class="h-80">
+                            <img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/6bb7c099c2-65a259068d40d97d5674.png" alt="A steaming, hearty lentil soup in a rustic stoneware bowl, garnished with fresh herbs, next to a piece of crusty artisan bread. Cozy and warm lighting." />
+                        </div>
+                        <div class="absolute inset-0 bg-black/60 flex items-end p-6">
+                            <h3 class="font-playfair text-2xl font-bold text-white">Hearty Soups</h3>
+                        </div>
+                    </div>
+                    <div id="category-card-4" class="group relative overflow-hidden rounded-lg">
+                        <div class="h-80">
+                            <img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/c14cf638ba-3152e9f006f319a8a8b2.png" alt="An elegant display of prepared vegan meals, such as quinoa bowls and stuffed bell peppers, presented in eco-friendly packaging. Clean, modern, and appetizing." />
+                        </div>
+                        <div class="absolute inset-0 bg-black/60 flex items-end p-6">
+                            <h3 class="font-playfair text-2xl font-bold text-white">Vegan Meals</h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Ethos Section -->
+        <section id="ethos-section" class="py-24 bg-brand-black">
+            <div class="container mx-auto px-6 lg:px-8">
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-12 text-center">
+                    <div id="ethos-card-1" class="flex flex-col items-center">
+                        <div class="flex items-center justify-center h-20 w-20 mb-6 border-2 border-brand-gold/50 rounded-full">
+                            <i class="fa-solid fa-carrot text-brand-gold text-3xl"></i>
+                        </div>
+                        <h3 class="font-playfair text-2xl font-semibold text-white mb-3">Peak Freshness</h3>
+                        <p class="text-brand-gray leading-relaxed">We partner with local farms and trusted suppliers to bring you produce at the absolute peak of its flavour and nutritional value.</p>
+                    </div>
+                    <div id="ethos-card-2" class="flex flex-col items-center">
+                        <div class="flex items-center justify-center h-20 w-20 mb-6 border-2 border-brand-gold/50 rounded-full">
+                            <i class="fa-solid fa-lightbulb text-brand-gold text-3xl"></i>
+                        </div>
+                        <h3 class="font-playfair text-2xl font-semibold text-white mb-3">Culinary Craft</h3>
+                        <p class="text-brand-gray leading-relaxed">Our in-house chefs transform the finest ingredients into delicious, ready-to-eat meals, soups, and salads with creativity and care.</p>
+                    </div>
+                    <div id="ethos-card-3" class="flex flex-col items-center">
+                        <div class="flex items-center justify-center h-20 w-20 mb-6 border-2 border-brand-gold/50 rounded-full">
+                            <i class="fa-solid fa-earth-americas text-brand-gold text-3xl"></i>
+                        </div>
+                        <h3 class="font-playfair text-2xl font-semibold text-white mb-3">Sustainable Sourcing</h3>
+                        <p class="text-brand-gray leading-relaxed">A commitment to organic practices and sustainable methods is at the core of our philosophy, ensuring a better planet for all.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Location Section -->
+        <section id="location-section" class="h-[650px] relative flex items-center">
+            <div class="absolute inset-0 z-0">
+                <img class="w-full h-full object-cover" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/501a69807f-e1132b1745bd29f363b8.png" alt="A stylized, elegant, dark-themed map of Old Toronto, with St Lawrence Market highlighted in a subtle gold color. The map has a vintage, sophisticated feel." />
+                <div class="absolute inset-0 bg-brand-black/70"></div>
+            </div>
+            <div class="relative z-10 container mx-auto px-6 lg:px-8">
+                <div class="max-w-md bg-brand-black/80 backdrop-blur-sm p-10 rounded-lg border border-brand-gold/30">
+                    <h2 class="font-playfair text-4xl font-bold text-white mb-4">Find Us</h2>
+                    <p class="text-brand-gray text-lg mb-6">Visit our flagship store and discover a new standard of freshness and quality in the heart of the city.</p>
+                    <div class="space-y-4 text-white">
+                        <div class="flex items-start">
+                            <i class="fa-solid fa-location-dot text-brand-turquoise text-xl mt-1 mr-4"></i>
+                            <div>
+                                <h4 class="font-semibold">St Lawrence Market, Upper Level</h4>
+                                <p class="text-brand-gray">93-95 Front St E, Toronto, ON M5E 1C3</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <i class="fa-solid fa-clock text-brand-turquoise text-xl mt-1 mr-4"></i>
+                            <div>
+                                <h4 class="font-semibold">Opening Soon</h4>
+                                <p class="text-brand-gray">Stay tuned for our grand opening hours.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Final CTA Section -->
+        <section id="cta-section" class="py-24 bg-[#1a1a1a]">
+            <div class="container mx-auto px-6 lg:px-8 text-center">
+                 <h2 class="font-playfair text-4xl font-bold text-white mb-4">Be the First to Know</h2>
+                 <p class="max-w-2xl mx-auto text-brand-gray text-lg mb-10">Don't miss out on our grand opening. Join the Maison Fresh family today.</p>
+                 <form id="email-signup-form-bottom" class="w-full max-w-lg mx-auto flex flex-col sm:flex-row gap-4">
+                    <input type="email" placeholder="Your best email address" class="flex-grow bg-white/10 text-white placeholder-gray-400 px-6 py-4 rounded-full border-2 border-brand-gold/50 focus:outline-none focus:ring-2 focus:ring-brand-gold focus:border-brand-gold transition-all duration-300">
+                    <button type="submit" class="bg-brand-gold hover:bg-brand-gold-light text-brand-black font-bold px-8 py-4 rounded-full transition-transform duration-300 hover:scale-105">Keep Me Updated</button>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer id="footer" class="bg-brand-black border-t border-brand-gold/20 py-8">
+        <div class="container mx-auto px-6 lg:px-8 flex flex-col sm:flex-row justify-between items-center">
+            <p class="text-brand-gray text-sm">&copy; 2025 Maison Fresh. All Rights Reserved.</p>
+            <div id="social-links" class="flex space-x-6 mt-4 sm:mt-0">
+                <a href="#" class="text-brand-gray hover:text-brand-gold transition-colors"><i class="fa-brands fa-instagram fa-lg"></i></a>
+                <a href="#" class="text-brand-gray hover:text-brand-gold transition-colors"><i class="fa-brands fa-facebook-f fa-lg"></i></a>
+                <a href="#" class="text-brand-gray hover:text-brand-gold transition-colors"><i class="fa-brands fa-twitter fa-lg"></i></a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
